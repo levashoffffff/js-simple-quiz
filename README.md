@@ -30,11 +30,11 @@
 3. Откройте `index.html` в браузере через плагин LiveServer
 
 ## Структура проекта
-quiz-project/
-├── index.html # Основной HTML файл
-├── main.css # Стили приложения
-├── main.js # JavaScript логика
-└── README.md # Документация проекта
+quiz-project/<br>
+├── index.html # Основной HTML файл<br>
+├── main.css # Стили приложения<br>
+├── main.js # JavaScript логика<br>
+└── README.md # Документация проекта<br>
 
 ## Как использовать
 
